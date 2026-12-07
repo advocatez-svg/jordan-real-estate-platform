@@ -18,23 +18,6 @@
   },
   {
     "post_number": "2",
-    "area": "عبدون",
-    "floor": "روف",
-    "price": "180000",
-    "size": "330",
-    "ppm": "",
-    "discount_vs_reference_pct": "",
-    "price_comparison_available": false,
-    "phone": "0790180000",
-    "advertiser_type": "غير محدد",
-    "area_confidence": "needs_area_verification",
-    "source": "السوق المفتوح",
-    "title": "روف طابقي فاخر للبيع في عبدون - قرب السفارة البريطانية 330م مع ترسات 30م تشطيب سوبر ديلوكس بسعر مغري",
-    "url": "https://jo.opensooq.com/ar/search/290307846",
-    "source_bucket": "ground-roof"
-  },
-  {
-    "post_number": "3",
     "area": "خلدا",
     "floor": "أرضي",
     "price": "105000",
@@ -51,7 +34,7 @@
     "source_bucket": "ground-roof"
   },
   {
-    "post_number": "4",
+    "post_number": "3",
     "area": "دابوق",
     "floor": "روف",
     "price": "175000",
@@ -68,7 +51,7 @@
     "source_bucket": "ground-roof"
   },
   {
-    "post_number": "5",
+    "post_number": "4",
     "area": "دابوق",
     "floor": "روف",
     "price": "225000",
@@ -82,6 +65,23 @@
     "source": "Bayut",
     "title": "روف طابقي مع ترسات للبيع في دابوق، مساحة كلية 330 م",
     "url": "https://www.bayut.jo/en/property/details-HMMS2282.html",
+    "source_bucket": "ground-roof"
+  },
+  {
+    "post_number": "5",
+    "area": "طريق المطار",
+    "floor": "روف",
+    "price": "109000",
+    "size": "225",
+    "ppm": "",
+    "discount_vs_reference_pct": "",
+    "price_comparison_available": false,
+    "phone": "0787549609",
+    "advertiser_type": "غير محدد",
+    "area_confidence": "needs_area_verification",
+    "source": "السوق المفتوح",
+    "title": "شقة للبيع طريق المطار مقابل كلية لومينوس 225 م مع 80 م مساحة روف",
+    "url": "https://jo.opensooq.com/ar/search/290025886",
     "source_bucket": "ground-roof"
   },
   {
