@@ -120,23 +120,6 @@
   },
   {
     "post_number": "8",
-    "area": "دير غبار",
-    "floor": "الطابق غير مذكور",
-    "price": "190000",
-    "size": "365",
-    "ppm": "",
-    "discount_vs_reference_pct": "",
-    "price_comparison_available": false,
-    "phone": "0775714939",
-    "advertiser_type": "وسيط / منصة عقارية",
-    "area_confidence": "needs_area_verification",
-    "source": "Bayut",
-    "title": "Last floor with a distinctive roof for sale in the most beautiful areas of Deir Ghbar, an area of ​​​​365 m, at the price of a snapshot",
-    "url": "https://www.bayut.jo/en/property/details-QU4172022.html",
-    "source_bucket": "standard-floor"
-  },
-  {
-    "post_number": "9",
     "area": "خلدا",
     "floor": "الطابق غير مذكور",
     "price": "75000",
@@ -153,7 +136,7 @@
     "source_bucket": "standard-floor"
   },
   {
-    "post_number": "10",
+    "post_number": "9",
     "area": "طريق المطار",
     "floor": "الطابق غير مذكور",
     "price": "80000",
@@ -167,6 +150,23 @@
     "source": "Bayut",
     "title": "Distinctive apartment for sale in Airport Road",
     "url": "https://www.bayut.jo/en/property/details-QE2772021.html",
+    "source_bucket": "standard-floor"
+  },
+  {
+    "post_number": "10",
+    "area": "دير غبار",
+    "floor": "الطابق غير مذكور",
+    "price": "110000",
+    "size": "205",
+    "ppm": "537",
+    "discount_vs_reference_pct": "39",
+    "price_comparison_available": true,
+    "phone": "0799121266",
+    "advertiser_type": "وسيط / منصة عقارية",
+    "area_confidence": "advertised_area_only",
+    "source": "Bayut",
+    "title": "Apartment For Sale In Dair Ghbar",
+    "url": "https://www.bayut.jo/en/property/details-KN73684.html",
     "source_bucket": "standard-floor"
   },
   {
@@ -292,6 +292,23 @@
     "post_number": "18",
     "area": "الجبيهة",
     "floor": "الطابق غير مذكور",
+    "price": "61000",
+    "size": "145",
+    "ppm": "421",
+    "discount_vs_reference_pct": "24",
+    "price_comparison_available": true,
+    "phone": "0790832389",
+    "advertiser_type": "وسيط / منصة عقارية",
+    "area_confidence": "advertised_area_only",
+    "source": "Bayut",
+    "title": "3-Bedroom Apartment For Sale in Al Jubaiha, Amman",
+    "url": "https://www.bayut.jo/en/property/details-111427.html",
+    "source_bucket": "middle-class"
+  },
+  {
+    "post_number": "19",
+    "area": "الجبيهة",
+    "floor": "الطابق غير مذكور",
     "price": "55000",
     "size": "130",
     "ppm": "423",
@@ -306,7 +323,7 @@
     "source_bucket": "middle-class"
   },
   {
-    "post_number": "19",
+    "post_number": "20",
     "area": "شفا بدران",
     "floor": "الطابق غير مذكور",
     "price": "65000",
@@ -323,7 +340,7 @@
     "source_bucket": "middle-class"
   },
   {
-    "post_number": "20",
+    "post_number": "21",
     "area": "شفا بدران",
     "floor": "الطابق غير مذكور",
     "price": "55000",
@@ -337,23 +354,6 @@
     "source": "Bayut",
     "title": "شقة جديدة للبيع بشفا بدران الكوم بسعر مميز",
     "url": "https://www.bayut.jo/en/property/details-7187934.html",
-    "source_bucket": "middle-class"
-  },
-  {
-    "post_number": "21",
-    "area": "الجبيهة",
-    "floor": "الطابق غير مذكور",
-    "price": "68000",
-    "size": "150",
-    "ppm": "453",
-    "discount_vs_reference_pct": "18",
-    "price_comparison_available": true,
-    "phone": "0792395756",
-    "advertiser_type": "وسيط / منصة عقارية",
-    "area_confidence": "advertised_area_only",
-    "source": "Bayut",
-    "title": "3-Bedroom Apartment For Sale in Al Jubaiha, Amman",
-    "url": "https://www.bayut.jo/en/property/details-109828.html",
     "source_bucket": "middle-class"
   }
 ]
