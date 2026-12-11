@@ -35,23 +35,6 @@
   },
   {
     "post_number": "3",
-    "area": "خلدا",
-    "floor": "أرضي",
-    "price": "105000",
-    "size": "205",
-    "ppm": "",
-    "discount_vs_reference_pct": "",
-    "price_comparison_available": false,
-    "phone": "0781928559",
-    "advertiser_type": "غير محدد",
-    "area_confidence": "needs_area_verification",
-    "source": "السوق المفتوح",
-    "title": "شقة أرضية مميزة للبيع في خلدا - مقابل ميداس وخلف مستشفى السعودي 205م مع حديقة 200م بسعر مغري",
-    "url": "https://jo.opensooq.com/ar/search/290313740",
-    "source_bucket": "ground-roof"
-  },
-  {
-    "post_number": "4",
     "area": "دابوق",
     "floor": "روف",
     "price": "175000",
@@ -68,7 +51,7 @@
     "source_bucket": "ground-roof"
   },
   {
-    "post_number": "5",
+    "post_number": "4",
     "area": "دابوق",
     "floor": "روف",
     "price": "225000",
@@ -85,12 +68,29 @@
     "source_bucket": "ground-roof"
   },
   {
+    "post_number": "5",
+    "area": "طريق المطار",
+    "floor": "روف",
+    "price": "109000",
+    "size": "225",
+    "ppm": "",
+    "discount_vs_reference_pct": "",
+    "price_comparison_available": false,
+    "phone": "0781928559",
+    "advertiser_type": "غير محدد",
+    "area_confidence": "needs_area_verification",
+    "source": "السوق المفتوح",
+    "title": "شقة للبيع طريق المطار مقابل كلية لومينوس 225 م مع 80 م مساحة روف",
+    "url": "https://jo.opensooq.com/ar/search/290025886",
+    "source_bucket": "ground-roof"
+  },
+  {
     "post_number": "6",
     "area": "خلدا",
     "floor": "الطابق غير مذكور",
-    "price": "105000",
-    "size": "240",
-    "ppm": "438",
+    "price": "110000",
+    "size": "250",
+    "ppm": "440",
     "discount_vs_reference_pct": "40",
     "price_comparison_available": true,
     "phone": "0799999238",
@@ -103,23 +103,6 @@
   },
   {
     "post_number": "7",
-    "area": "خلدا",
-    "floor": "الطابق غير مذكور",
-    "price": "105000",
-    "size": "240",
-    "ppm": "",
-    "discount_vs_reference_pct": "",
-    "price_comparison_available": false,
-    "phone": "0781928559",
-    "advertiser_type": "غير محدد",
-    "area_confidence": "needs_area_verification",
-    "source": "السوق المفتوح",
-    "title": "شقة للبيع في خلدا مطلة علي دابوق 240م مدخل مستقل وتراس أمامي بسعر مميز",
-    "url": "https://jo.opensooq.com/ar/search/291237418",
-    "source_bucket": "standard-floor"
-  },
-  {
-    "post_number": "8",
     "area": "خلدا",
     "floor": "الطابق غير مذكور",
     "price": "75000",
@@ -136,7 +119,7 @@
     "source_bucket": "standard-floor"
   },
   {
-    "post_number": "9",
+    "post_number": "8",
     "area": "طريق المطار",
     "floor": "الطابق غير مذكور",
     "price": "80000",
@@ -153,7 +136,7 @@
     "source_bucket": "standard-floor"
   },
   {
-    "post_number": "10",
+    "post_number": "9",
     "area": "أم السماق",
     "floor": "الطابق غير مذكور",
     "price": "82000",
@@ -167,6 +150,23 @@
     "source": "السوق المفتوح",
     "title": "شقة للبيع ام السماق خلف مطاعم ورد 175م",
     "url": "https://jo.opensooq.com/ar/search/290122554",
+    "source_bucket": "standard-floor"
+  },
+  {
+    "post_number": "10",
+    "area": "أم السماق",
+    "floor": "الطابق غير مذكور",
+    "price": "82000",
+    "size": "175",
+    "ppm": "469",
+    "discount_vs_reference_pct": "39",
+    "price_comparison_available": true,
+    "phone": "0781928559",
+    "advertiser_type": "غير محدد",
+    "area_confidence": "advertised_area_only",
+    "source": "السوق المفتوح",
+    "title": "شقة للبيع خلف مطعم ورد وفندق الموفنبيك 175م سوبر ديلوكس بسعر مغري",
+    "url": "https://jo.opensooq.com/ar/search/289033858",
     "source_bucket": "standard-floor"
   },
   {
