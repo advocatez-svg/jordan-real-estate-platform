@@ -110,7 +110,7 @@
     "ppm": "456",
     "discount_vs_reference_pct": "40",
     "price_comparison_available": true,
-    "phone": "0775891836",
+    "phone": "0790180000",
     "advertiser_type": "غير محدد",
     "area_confidence": "deed_area_extracted",
     "source": "السوق المفتوح",
@@ -188,23 +188,6 @@
   },
   {
     "post_number": "12",
-    "area": "أم السماق",
-    "floor": "الطابق غير مذكور",
-    "price": "82000",
-    "size": "175",
-    "ppm": "469",
-    "discount_vs_reference_pct": "38",
-    "price_comparison_available": true,
-    "phone": "0775891836",
-    "advertiser_type": "غير محدد",
-    "area_confidence": "advertised_area_only",
-    "source": "السوق المفتوح",
-    "title": "شقة للبيع خلف مطعم ورد وفندق الموفنبيك 175م سوبر ديلوكس بسعر مغري",
-    "url": "https://jo.opensooq.com/ar/search/289033858",
-    "source_bucket": "standard-floor"
-  },
-  {
-    "post_number": "13",
     "area": "دابوق",
     "floor": "الطابق غير مذكور",
     "price": "125000",
@@ -218,6 +201,23 @@
     "source": "Bayut",
     "title": "Apartment For Sale In Dair Ghbar",
     "url": "https://www.bayut.jo/en/property/details-KN48014.html",
+    "source_bucket": "standard-floor"
+  },
+  {
+    "post_number": "13",
+    "area": "دابوق",
+    "floor": "الطابق غير مذكور",
+    "price": "260000",
+    "size": "400",
+    "ppm": "650",
+    "discount_vs_reference_pct": "38",
+    "price_comparison_available": true,
+    "phone": "0798040408",
+    "advertiser_type": "وسيط / منصة عقارية",
+    "area_confidence": "advertised_area_only",
+    "source": "Bayut",
+    "title": "Basement floor apartment for sale in Dabouq | 400 SQM",
+    "url": "https://www.bayut.jo/en/property/details-DKTT4517.html",
     "source_bucket": "standard-floor"
   },
   {
@@ -275,23 +275,6 @@
     "post_number": "17",
     "area": "الجبيهة",
     "floor": "الطابق غير مذكور",
-    "price": "98000",
-    "size": "235",
-    "ppm": "417",
-    "discount_vs_reference_pct": "24",
-    "price_comparison_available": true,
-    "phone": "0799737500",
-    "advertiser_type": "وسيط / منصة عقارية",
-    "area_confidence": "advertised_area_only",
-    "source": "Bayut",
-    "title": "4 Bedrooms Apartment For Sale Al Jubaiha, Amman",
-    "url": "https://www.bayut.jo/en/property/details-107708.html",
-    "source_bucket": "middle-class"
-  },
-  {
-    "post_number": "18",
-    "area": "الجبيهة",
-    "floor": "الطابق غير مذكور",
     "price": "61000",
     "size": "145",
     "ppm": "421",
@@ -306,7 +289,7 @@
     "source_bucket": "middle-class"
   },
   {
-    "post_number": "19",
+    "post_number": "18",
     "area": "الجبيهة",
     "floor": "الطابق غير مذكور",
     "price": "55000",
@@ -323,7 +306,7 @@
     "source_bucket": "middle-class"
   },
   {
-    "post_number": "20",
+    "post_number": "19",
     "area": "شفا بدران",
     "floor": "الطابق غير مذكور",
     "price": "65000",
@@ -340,7 +323,7 @@
     "source_bucket": "middle-class"
   },
   {
-    "post_number": "21",
+    "post_number": "20",
     "area": "شفا بدران",
     "floor": "الطابق غير مذكور",
     "price": "55000",
@@ -354,6 +337,23 @@
     "source": "Bayut",
     "title": "شقة جديدة للبيع بشفا بدران الكوم بسعر مميز",
     "url": "https://www.bayut.jo/en/property/details-7187934.html",
+    "source_bucket": "middle-class"
+  },
+  {
+    "post_number": "21",
+    "area": "الجبيهة",
+    "floor": "الطابق غير مذكور",
+    "price": "68000",
+    "size": "150",
+    "ppm": "453",
+    "discount_vs_reference_pct": "18",
+    "price_comparison_available": true,
+    "phone": "0792395756",
+    "advertiser_type": "وسيط / منصة عقارية",
+    "area_confidence": "advertised_area_only",
+    "source": "Bayut",
+    "title": "3-Bedroom Apartment For Sale in Al Jubaiha, Amman",
+    "url": "https://www.bayut.jo/en/property/details-109828.html",
     "source_bucket": "middle-class"
   }
 ]
