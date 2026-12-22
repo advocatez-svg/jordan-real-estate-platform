@@ -18,23 +18,6 @@
   },
   {
     "post_number": "2",
-    "area": "طريق المطار",
-    "floor": "روف",
-    "price": "109000",
-    "size": "225",
-    "ppm": "",
-    "discount_vs_reference_pct": "",
-    "price_comparison_available": false,
-    "phone": "0775891836",
-    "advertiser_type": "غير محدد",
-    "area_confidence": "needs_area_verification",
-    "source": "السوق المفتوح",
-    "title": "شقة للبيع طريق المطار مقابل كلية لومينوس 225 م مع 80 م مساحة روف",
-    "url": "https://jo.opensooq.com/ar/search/290025886",
-    "source_bucket": "ground-roof"
-  },
-  {
-    "post_number": "3",
     "area": "أم السماق",
     "floor": "أرضي",
     "price": "129000",
@@ -48,6 +31,23 @@
     "source": "السوق المفتوح",
     "title": "شقة أرضية للبيع ام السماق مساحة 220م 4 نوم مع ترس و حديقة 200م سوبر ديلوكس بسعر مميز جداً",
     "url": "https://jo.opensooq.com/ar/search/291427590",
+    "source_bucket": "ground-roof"
+  },
+  {
+    "post_number": "3",
+    "area": "خلدا",
+    "floor": "أرضي",
+    "price": "90000",
+    "size": "165",
+    "ppm": "",
+    "discount_vs_reference_pct": "",
+    "price_comparison_available": false,
+    "phone": "0775891836",
+    "advertiser_type": "غير محدد",
+    "area_confidence": "needs_area_verification",
+    "source": "السوق المفتوح",
+    "title": "شقة أرضية مميزة للبيع في خلدا قرب المعارف 165م مع حديقة وترسات 150م بسعر مغري",
+    "url": "https://jo.opensooq.com/ar/search/290567806",
     "source_bucket": "ground-roof"
   },
   {
@@ -69,10 +69,10 @@
   },
   {
     "post_number": "5",
-    "area": "خلدا",
+    "area": "دابوق",
     "floor": "أرضي",
-    "price": "90000",
-    "size": "165",
+    "price": "165000",
+    "size": "220",
     "ppm": "",
     "discount_vs_reference_pct": "",
     "price_comparison_available": false,
@@ -80,8 +80,8 @@
     "advertiser_type": "غير محدد",
     "area_confidence": "needs_area_verification",
     "source": "السوق المفتوح",
-    "title": "شقة أرضية مميزة للبيع في خلدا قرب المعارف 165م مع حديقة وترسات 150م بسعر مغري",
-    "url": "https://jo.opensooq.com/ar/search/290567806",
+    "title": "شقة أرضية جديدة للبيع دابوق مساحة 220م مع ترس و حديقة 150م تشطيبات سوبر ديلوكس بسعر مميز",
+    "url": "https://jo.opensooq.com/ar/search/290804712",
     "source_bucket": "ground-roof"
   },
   {
