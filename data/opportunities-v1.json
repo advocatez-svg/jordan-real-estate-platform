@@ -19,23 +19,6 @@
   {
     "post_number": "2",
     "area": "أم السماق",
-    "floor": "روف",
-    "price": "175000",
-    "size": "320",
-    "ppm": "",
-    "discount_vs_reference_pct": "",
-    "price_comparison_available": false,
-    "phone": "0797020207",
-    "advertiser_type": "وسيط / منصة عقارية",
-    "area_confidence": "needs_area_verification",
-    "source": "Bayut",
-    "title": "رووف للبيع في الاردن -عمان - ام السماق مساحه 320م  ",
-    "url": "https://www.bayut.jo/en/property/details-elitejo2960.html",
-    "source_bucket": "ground-roof"
-  },
-  {
-    "post_number": "3",
-    "area": "أم السماق",
     "floor": "أرضي",
     "price": "129000",
     "size": "220",
@@ -51,7 +34,7 @@
     "source_bucket": "ground-roof"
   },
   {
-    "post_number": "4",
+    "post_number": "3",
     "area": "خلدا",
     "floor": "روف",
     "price": "120000",
@@ -65,6 +48,23 @@
     "source": "السوق المفتوح",
     "title": "شقة طابق أخير مع روف للبيع خلدا مساحة 235م مع تراسات تشطيبات سوبر ديلوكس اطلالة رائعة بسعر مميز جداً",
     "url": "https://jo.opensooq.com/ar/search/291210454",
+    "source_bucket": "ground-roof"
+  },
+  {
+    "post_number": "4",
+    "area": "دابوق",
+    "floor": "أرضي",
+    "price": "165000",
+    "size": "220",
+    "ppm": "",
+    "discount_vs_reference_pct": "",
+    "price_comparison_available": false,
+    "phone": "0790180000",
+    "advertiser_type": "غير محدد",
+    "area_confidence": "needs_area_verification",
+    "source": "السوق المفتوح",
+    "title": "شقة أرضية جديدة للبيع دابوق مساحة 220م مع ترس و حديقة 150م تشطيبات سوبر ديلوكس بسعر مميز",
+    "url": "https://jo.opensooq.com/ar/search/290804712",
     "source_bucket": "ground-roof"
   },
   {
