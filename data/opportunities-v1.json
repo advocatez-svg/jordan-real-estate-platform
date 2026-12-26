@@ -18,6 +18,23 @@
   },
   {
     "post_number": "2",
+    "area": "خلدا",
+    "floor": "روف",
+    "price": "90000",
+    "size": "210",
+    "ppm": "",
+    "discount_vs_reference_pct": "",
+    "price_comparison_available": false,
+    "phone": "0790180000",
+    "advertiser_type": "غير محدد",
+    "area_confidence": "needs_area_verification",
+    "source": "السوق المفتوح",
+    "title": "شقة للبيع طابق أخير مع روف خلدا مساحة 210م مع تراسات تشطيبات سوبر ديلوكس بسعر مميز جداً",
+    "url": "https://jo.opensooq.com/ar/search/291889054",
+    "source_bucket": "ground-roof"
+  },
+  {
+    "post_number": "3",
     "area": "أم السماق",
     "floor": "أرضي",
     "price": "129000",
@@ -31,23 +48,6 @@
     "source": "السوق المفتوح",
     "title": "شقة أرضية للبيع ام السماق مساحة 220م 4 نوم مع ترس و حديقة 200م سوبر ديلوكس بسعر مميز جداً",
     "url": "https://jo.opensooq.com/ar/search/291427590",
-    "source_bucket": "ground-roof"
-  },
-  {
-    "post_number": "3",
-    "area": "عبدون",
-    "floor": "أرضي",
-    "price": "180000",
-    "size": "230",
-    "ppm": "",
-    "discount_vs_reference_pct": "",
-    "price_comparison_available": false,
-    "phone": "0790180000",
-    "advertiser_type": "غير محدد",
-    "area_confidence": "needs_area_verification",
-    "source": "السوق المفتوح",
-    "title": "شقه أرضية جديدة للبيع عبدون مساحات 230م مع تراسات و حدائق تشطيبات ديكورات سوبر ديلوكس بأسعار مميزة",
-    "url": "https://jo.opensooq.com/ar/search/290578626",
     "source_bucket": "ground-roof"
   },
   {
