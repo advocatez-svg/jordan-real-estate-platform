@@ -2,23 +2,6 @@
   {
     "post_number": "1",
     "area": "خلدا",
-    "floor": "أرضي",
-    "price": "75000",
-    "size": "150",
-    "ppm": "500",
-    "discount_vs_reference_pct": "40",
-    "price_comparison_available": true,
-    "phone": "0799999238",
-    "advertiser_type": "وسيط / منصة عقارية",
-    "area_confidence": "deed_area_extracted",
-    "source": "Bayut",
-    "title": "شقة أرضية للبيع عرقوب خلدا 150م مدخل مستقل تراس امامى بسعر مميز",
-    "url": "https://www.bayut.jo/en/property/details-AH684994.html",
-    "source_bucket": "ground-roof"
-  },
-  {
-    "post_number": "2",
-    "area": "خلدا",
     "floor": "روف",
     "price": "90000",
     "size": "210",
@@ -34,7 +17,7 @@
     "source_bucket": "ground-roof"
   },
   {
-    "post_number": "3",
+    "post_number": "2",
     "area": "أم السماق",
     "floor": "أرضي",
     "price": "129000",
@@ -51,7 +34,7 @@
     "source_bucket": "ground-roof"
   },
   {
-    "post_number": "4",
+    "post_number": "3",
     "area": "دابوق",
     "floor": "أرضي",
     "price": "165000",
@@ -68,7 +51,7 @@
     "source_bucket": "ground-roof"
   },
   {
-    "post_number": "5",
+    "post_number": "4",
     "area": "دابوق",
     "floor": "روف",
     "price": "175000",
@@ -82,6 +65,23 @@
     "source": "السوق المفتوح",
     "title": "شقه دوبلكس جديدة للبيع طابق أخير مع روف دابوق مساحة 265م مع تراسات اطلالة رائعة بسعر مميز",
     "url": "https://jo.opensooq.com/ar/search/290941710",
+    "source_bucket": "ground-roof"
+  },
+  {
+    "post_number": "5",
+    "area": "دابوق",
+    "floor": "أرضي",
+    "price": "140000",
+    "size": "180",
+    "ppm": "",
+    "discount_vs_reference_pct": "",
+    "price_comparison_available": false,
+    "phone": "0797020207",
+    "advertiser_type": "وسيط / منصة عقارية",
+    "area_confidence": "needs_area_verification",
+    "source": "Bayut",
+    "title": "شقه أرضي للبيع في الاردن - عمان - دابوق بمساحه 180م",
+    "url": "https://www.bayut.jo/en/property/details-elitejo3997.html",
     "source_bucket": "ground-roof"
   },
   {
