@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source_ref": "HEAD",
-  "source_commit": "ee19be8cc03f3fe359e06018c2f0dac8719699fa",
-  "source_updated_at": "2026-12-29T19:39:33Z",
+  "source_commit": "3a63f27ed5f9031c6e7e754943f81fd43bf7418f",
+  "source_updated_at": "2026-12-30T00:04:13Z",
   "source_files": [
     "data/top_deals.json",
     "data/standard_floor_top_deals.json",
