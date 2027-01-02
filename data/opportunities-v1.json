@@ -35,6 +35,23 @@
   },
   {
     "post_number": "3",
+    "area": "خلدا",
+    "floor": "أرضي",
+    "price": "105000",
+    "size": "175",
+    "ppm": "",
+    "discount_vs_reference_pct": "",
+    "price_comparison_available": false,
+    "phone": "0790180000",
+    "advertiser_type": "غير محدد",
+    "area_confidence": "needs_area_verification",
+    "source": "السوق المفتوح",
+    "title": "شقه أرضية جديدة للبيع خلدا مساحه 175م مع تراسات و حدائق تشطيبات وديكورات سوبر ديلوكس",
+    "url": "https://jo.opensooq.com/ar/search/291762894",
+    "source_bucket": "ground-roof"
+  },
+  {
+    "post_number": "4",
     "area": "دابوق",
     "floor": "روف",
     "price": "175000",
@@ -51,7 +68,7 @@
     "source_bucket": "ground-roof"
   },
   {
-    "post_number": "4",
+    "post_number": "5",
     "area": "دابوق",
     "floor": "أرضي",
     "price": "140000",
@@ -65,23 +82,6 @@
     "source": "Bayut",
     "title": "شقه أرضي للبيع في الاردن - عمان - دابوق بمساحه 180م",
     "url": "https://www.bayut.jo/en/property/details-elitejo3997.html",
-    "source_bucket": "ground-roof"
-  },
-  {
-    "post_number": "5",
-    "area": "خلدا",
-    "floor": "أرضي",
-    "price": "105000",
-    "size": "175",
-    "ppm": "",
-    "discount_vs_reference_pct": "",
-    "price_comparison_available": false,
-    "phone": "0790180000",
-    "advertiser_type": "غير محدد",
-    "area_confidence": "needs_area_verification",
-    "source": "السوق المفتوح",
-    "title": "شقه أرضية جديدة للبيع خلدا مساحه 175م مع تراسات و حدائق تشطيبات وديكورات سوبر ديلوكس",
-    "url": "https://jo.opensooq.com/ar/search/291762894",
     "source_bucket": "ground-roof"
   },
   {
